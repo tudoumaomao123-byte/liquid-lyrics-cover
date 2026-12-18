@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+.cache/
+out/
+dist/
+node_modules/

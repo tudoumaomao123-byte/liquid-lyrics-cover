@@ -1,0 +1,60 @@
+# Third-Party Notices & Compliance
+
+## 1. Duoasa/Liquid-Glass-Design-Spec (MIT License)
+
+This skill follows the design tokens, concentric corner geometry, and top-to-bottom dark
+feathered Liquid Glass specification from **Liquid-Glass-Design-Spec**
+(https://github.com/Duoasa/Liquid-Glass-Design-Spec).
+In particular, `references/tokens.json` is redistributed verbatim from that repository,
+and `references/design-spec.md` summarizes its specification.
+
+Original license notice:
+
+```text
+MIT License
+
+Copyright (c) 2026 Duoasa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+---
+
+## 2. Trademarks & Independence
+
+This is an independent open-source skill and is not affiliated with, endorsed by, or
+sponsored by Apple Inc. Apple, macOS, SwiftUI, SF Symbols, and Apple Music are
+trademarks of Apple Inc., registered in the U.S. and other countries.
+
+The cross-platform WebGL2 template (`templates/liquid-lyrics-web.html`) relies exclusively
+on the host OS system font stack and original inline SVG paths; no proprietary Apple font
+or icon assets are bundled or redistributed.
+
+---
+
+## 3. User Content & Optional Artwork Lookup (`--auto-artwork`)
+
+- **Album artwork and track metadata** retrieved optionally via the public Apple iTunes
+  Search API (`--auto-artwork` / `scripts/fetch_artwork.py`) remain the copyright of their
+  respective record labels, artists, and rights holders, and are intended for personal
+  preview and non-commercial reference only.
+- **Lyrics and custom imagery** rendered by the user are the user's responsibility. For
+  public social media publishing, promotional material, or commercial use, supply your own
+  original or properly licensed artwork (`--artwork`, `--backdrop-image`) and original or
+  licensed text.
